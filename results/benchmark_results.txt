@@ -1,0 +1,19 @@
+=== Benchmark Results ===
+Total jobs loaded: 956
+Jobs with valid salary: 718
+
+--- Random Insertion Benchmark ---
+BST Insert Time: 0.001104 seconds
+AVL Insert Time: 0.002660 seconds
+BST Height: 16
+AVL Height: 9
+BST Average Range Query Time: 0.000015 seconds
+AVL Average Range Query Time: 0.000015 seconds
+
+--- Sorted Insertion Benchmark ---
+BST Insert Time: 0.007498 seconds
+AVL Insert Time: 0.002806 seconds
+BST Height: 216
+AVL Height: 8
+BST Average Range Query Time: 0.000032 seconds
+AVL Average Range Query Time: 0.000018 seconds
